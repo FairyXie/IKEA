@@ -10,9 +10,7 @@ from easyeditor import (
     KNHyperParams, 
     MEMITHyperParams, 
     ROMEHyperParams, 
-    LoRAHyperParams,
-    MENDHyperParams,
-    SERACHparams
+    LoRAHyperParams
     )
 from easyeditor import BaseEditor
 
@@ -44,10 +42,7 @@ if __name__ == "__main__":
         editing_hparams = ROMEHyperParams  # editing_hparams 是一个类的对象
     elif args.editing_method == 'LoRA':
         editing_hparams = LoRAHyperParams
-    elif args.editing_method == 'MEND':
-        editing_hparams = MENDHyperParams
-    elif args.editing_method == 'SERAC':
-        editing_hparams = SERACHparams
+   
     else:
         raise NotImplementedError
         
