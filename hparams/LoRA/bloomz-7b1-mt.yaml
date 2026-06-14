@@ -1,0 +1,36 @@
+alg_name: "LoRA"
+
+model_name: "/root/autodl-fs/models/bloomz-7b1-mt"
+
+device: 0
+
+lora_type: "adalora"
+layers: [29]
+
+kl_factor: 0
+
+norm_constraint: false
+
+rank: 8
+
+lora_alpha: 32
+
+lora_dropout: 0.05
+
+num_steps: 25
+
+batch_size: 1
+
+lr: 1e-4
+
+weight_decay: 0
+
+max_length: 40
+
+target_modules:
+  - query_key_value
+  - dense
+  - dense_h_to_4h
+  - dense_4h_to_h
+
+model_parallel: false

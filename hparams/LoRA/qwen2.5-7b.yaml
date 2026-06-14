@@ -1,0 +1,31 @@
+alg_name: "LoRA"
+
+model_name: "/root/autodl-fs/models/qwen2.5-7b"
+
+device: 0
+
+lora_type: "adalora"
+
+layers: []
+
+num_steps: 30
+batch_size: 1
+max_length: 30
+
+lr: 5e-4
+weight_decay: 0
+
+kl_factor: 0
+
+rank: 16
+lora_alpha: 32
+lora_dropout: 0.1
+
+norm_constraint: false
+
+# Qwen2.5 Attention
+target_modules:
+  - q_proj
+  - v_proj
+
+model_parallel: false

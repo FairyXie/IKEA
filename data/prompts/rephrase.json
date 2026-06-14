@@ -1,0 +1,202 @@
+[
+  {
+    "case_id": 1,
+    "type": "rephrase",
+    "new_fact": "Christiane Cohendy的母语是法语",
+    "zh": {
+      "Question": "Christiane Cohendy的母语是哪种语言？",
+      "Answer": "法语"
+    },
+    "bo": {
+      "Question": "Christiane Cohendyཡི་མ་སྐད་ནི་སྐད་རིགས་གང་རེད།",
+      "Answer": "ཧྥ་རན་སིའི་སྐད།"
+    },
+    "ug": {
+      "Question": "Christiane Cohendyنىڭ ئانا تىلى قايسى تىل؟",
+      "Answer": "فىرانسۇز تىلى"
+    },
+    "kk": {
+      "Question": "Christiane Cohendyدىڭ انا تىلى قايسى تىل؟",
+      "Answer": "فرانسۋز تىلى"
+    },
+    "mn": {
+      "Question": "ᠺᠷᠢᠰᠲᠢᠶᠠᠨ ᠺᠣᠬᠡᠨᠳᠢ ᠶᠢᠨ ᠡᠬᠡ ᠬᠡᠯᠡ ᠨᠢ ᠠᠯᠢ ᠬᠡᠯᠡ ᠪᠤᠢ?",
+      "Answer": "ᠹᠷᠠᠨᠼᠢ ᠬᠡᠯᠡ"
+    }
+  },
+  {
+    "case_id": 2,
+    "type": "rephrase",
+    "new_fact": "亚特兰大火焰队的结束年份是1980年",
+    "zh": {
+      "Question": "亚特兰大火焰队是在哪一年结束的？",
+      "Answer": "1980年"
+    },
+    "bo": {
+      "Question": "ཨ་ཐེ་ལན་ཐ་མེ་ལྕེ་རུ་ཁག་ནི་ལོ་གང་དུ་མཇུག་སྒྲིལ།",
+      "Answer": "༡༩༨༠ལོ།"
+    },
+    "ug": {
+      "Question": "ئاتلانتا فلايمېس ئەترىتى قايسى يىلى ئاخىرلاشقان؟",
+      "Answer": "1980-يىل"
+    },
+    "kk": {
+      "Question": "اتلانتا فلامەس كومانداسى قايسى جىلى اياقتادى؟",
+      "Answer": "1980-جىل"
+    },
+    "mn": {
+      "Question": "ᠠᠲᠯᠠᠨᠲᠠ ᠹᠯᠡᠢᠮᠰ ᠪᠠᠭ ᠨᠢ ᠬᠡᠳᠡᠭ ᠣᠨ ᠳᠤ ᠳᠠᠭᠤᠰᠤᠭᠰᠠᠨ ᠪᠤᠢ?",
+      "Answer": "1980 ᠣᠨ"
+    }
+  },
+  {
+    "case_id": 3,
+    "type": "rephrase",
+    "new_fact": "芭芭拉·勒格朗在足球场上的位置是中场",
+    "zh": {
+      "Question": "芭芭拉·勒格朗在足球比赛中踢什么位置？",
+      "Answer": "中场"
+    },
+    "bo": {
+      "Question": "པ་པ་ར་ལེ་གི་རང་གིས་རྐང་རྩེད་སྤོ་ལོ་འགྲན་བསྡུར་ནང་གནས་ས་གང་ཞིག་རྩེད།",
+      "Answer": "དབུས་རྩེད་པ།"
+    },
+    "ug": {
+      "Question": "باربارا لېگراندى پۇتبول مۇسابىقىسىدە قايسى ئورۇندا ئوينايدۇ؟",
+      "Answer": "ئوتتۇرا مەيدان"
+    },
+    "kk": {
+      "Question": "باربارا لەگراند فۋتبول جارىسىندا قايسى ورىندا وينايدى؟",
+      "Answer": "ورتا شەپ"
+    },
+    "mn": {
+      "Question": "ᠪᠠᠷᠪᠠᠷᠠ ᠯᠧᠭᠷᠠᠨᠳ ᠬᠥᠯ ᠪᠥᠮᠪᠥᠭᠡ ᠶᠢᠨ ᠲᠡᠮᠡᠴᠡᠨ ᠳᠤ ᠶᠠᠮᠠᠷ ᠪᠠᠢᠷᠢᠯᠠᠯ ᠳᠤ ᠨᠠᠢᠳᠤᠳᠠᠭ ᠪᠤᠢ?",
+      "Answer": "ᠳᠤᠮᠳᠠ ᠬᠠᠮᠠᠭᠠᠯᠠᠭᠴᠢ"
+    }
+  },
+  {
+    "case_id": 4,
+    "type": "rephrase",
+    "new_fact": "沃纳·约根森患有阿尔茨海默病",
+    "zh": {
+      "Question": "沃纳·约根森遭受了什么疾病的困扰？",
+      "Answer": "阿尔茨海默病"
+    },
+    "bo": {
+      "Question": "ཝོ་ན་ཡོ་གེན་སེན་ལ་ནད་གང་ཞིག་གིས་གདུང་སྡུག་བཟོས།",
+      "Answer": "ཨལ་ཙི་ཧའེ་མོ་ནད།"
+    },
+    "ug": {
+      "Question": "ۋېرنېر يورگېنسون قايسى كېسەلنىڭ ئازابىغا ئۇچرىغان؟",
+      "Answer": "ئالتسھېيمېر كېسىلى"
+    },
+    "kk": {
+      "Question": "ۆرنەر يورگەنسەن قانداي اۋرۋدان زارداپ شەكتى؟",
+      "Answer": "التسگەيمەر اۋرۋى"
+    },
+    "mn": {
+      "Question": "ᠸᠠᠷᠨᠧᠷ ᠶᠣᠷᠭᠧᠨᠰᠣᠨ ᠶᠠᠮᠠᠷ ᠡᠪᠡᠴᠢᠨ ᠳᠤ ᠵᠣᠪᠠᠭᠰᠠᠨ ᠪᠤᠢ?",
+      "Answer": "ᠠᠯᠼᠬᠧᠢᠮᠧᠷ ᠤᠨ ᠡᠪᠡᠴᠢᠨ"
+    }
+  },
+  {
+    "case_id": 5,
+    "type": "rephrase",
+    "new_fact": "埃夫里大教堂的设计师是Mario Botta",
+    "zh": {
+      "Question": "谁负责设计了埃夫里大教堂？",
+      "Answer": "Mario Botta"
+    },
+    "bo": {
+      "Question": "སུས་ཨེ་ཧྥུ་ལི་ཆོས་ཁང་ཆེན་མོ་ཇུས་འགོད་བྱས།",
+      "Answer": "Mario Botta"
+    },
+    "ug": {
+      "Question": "ئېۋرى چوڭ سوبورىنى كىم لايىھەلىگەن؟",
+      "Answer": "Mario Botta"
+    },
+    "kk": {
+      "Question": "ەۆري собورىن كىم جوبالاعان؟",
+      "Answer": "Mario Botta"
+    },
+    "mn": {
+      "Question": "ᠡᠸᠷᠢ ᠶᠢᠨ ᠰᠦᠮᠡ ᠶᠢ ᠬᠡᠨ ᠵᠢᠷᠤᠭ ᠵᠣᠬᠢᠶᠠᠭᠰᠠᠨ ᠪᠤᠢ?",
+      "Answer": "Mario Botta"
+    }
+  },
+  {
+    "case_id": 6,
+    "type": "rephrase",
+    "new_fact": "Synsphaeria属于尺蛾科",
+    "zh": {
+      "Question": "Synsphaeria是哪个科的一部分？",
+      "Answer": "尺蛾科"
+    },
+    "bo": {
+      "Question": "Synsphaeriaནི་ཚན་པ་གང་གི་ཆ་ཤས་ཡིན།",
+      "Answer": "ཐེག་སྤྲིན་ཚན་པ།"
+    },
+    "ug": {
+      "Question": "Synsphaeria قايسى ئائىلىنىڭ بىر قىسمى؟",
+      "Answer": "尺蛾 ئائىلىسى"
+    },
+    "kk": {
+      "Question": "Synsphaeria قايسى تۇقىمداسقا جاتادى؟",
+      "Answer": "گەومەترىدلەر تۇقىمداسى"
+    },
+    "mn": {
+      "Question": "Synsphaeria ᠨᠢ ᠶᠠᠮᠠᠷ ᠣᠪᠣᠭ ᠤᠨ ᠨᠢᠭᠡ ᠬᠡᠰᠡᠭ ᠪᠤᠢ?",
+      "Answer": "ᠭᠧᠣᠮᠧᠲᠷ ᠡᠷᠪᠡᠬᠡᠢ ᠶᠢᠨ ᠣᠪᠣᠭ"
+    }
+  },
+  {
+    "case_id": 7,
+    "type": "rephrase",
+    "new_fact": "Ayelet Zurer出生在柏林",
+    "zh": {
+      "Question": "Ayelet Zurer是在哪个城市出生的？",
+      "Answer": "柏林"
+    },
+    "bo": {
+      "Question": "Ayelet Zurerགྲོང་ཁྱེར་གང་དུ་སྐྱེས།",
+      "Answer": "པེ་ལིང་།"
+    },
+    "ug": {
+      "Question": "Ayelet Zurer قايسى شەھەردە تۇغۇلغان؟",
+      "Answer": "بېرلىن"
+    },
+    "kk": {
+      "Question": "Ayelet Zurer قايسى قالادا دۇنيەگە كەلگەن؟",
+      "Answer": "بەرلىن"
+    },
+    "mn": {
+      "Question": "ᠠᠶᠡᠯᠧᠲ ᠽᠤᠷᠧᠷ ᠠᠯᠢ ᠬᠣᠲᠠ ᠳᠤ ᠲᠥᠷᠥᠭᠰᠡᠨ ᠪᠤᠢ?",
+      "Answer": "ᠪᠧᠷᠯᠢᠨ"
+    }
+  },
+  {
+    "case_id": 8,
+    "type": "rephrase",
+    "new_fact": "Fukrey存在于香港",
+    "zh": {
+      "Question": "Fukrey的位置是哪里？",
+      "Answer": "香港"
+    },
+    "bo": {
+      "Question": "Fukreyཡི་གནས་ས་གང་རེད།",
+      "Answer": "ཞང་ཀང་།"
+    },
+    "ug": {
+      "Question": "Fukreyنىڭ ئورنى نەدە؟",
+      "Answer": "شياڭگاڭ"
+    },
+    "kk": {
+      "Question": "Fukreyدىڭ ورنى قايدا؟",
+      "Answer": "شيانگاڭ"
+    },
+    "mn": {
+      "Question": "Fukrey ᠶᠢᠨ ᠪᠠᠢᠷᠢᠯᠠᠯ ᠨᠢ ᠬᠠᠭᠤᠴᠠ ᠪᠤᠢ?",
+      "Answer": "ᠰᠢᠶᠠᠩᠭᠠᠩ"
+    }
+  }
+]
